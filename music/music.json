@@ -1,6 +1,15 @@
 [
 	{
 	"type":"song",
+	"author":"The Rolling Stones",
+	"title":"Ruby Tuesday",
+	"year":null,
+	"lang":"en",
+	"youtube":"https://www.youtube.com/watch?v=ADtnUC_ctNk",
+	"playlist":[""]
+	},
+	{
+	"type":"song",
 	"author":"Paolo Nutini",
 	"title":"Jenny Don't Be Hasty",
 	"year":null,
@@ -180,7 +189,8 @@
 	"year":null,
 	"lang":"en",
 	"youtube":"https://www.youtube.com/watch?v=oAZLgsDRUv4",
-	"playlist":[""]
+	"playlist":[""],
+	"kksk":"20261125"
 	},
 	{
 	"type":"song",
@@ -509,7 +519,8 @@
 	"year": 1986,
 	"lang":"en",
 	"youtube":"https://www.youtube.com/watch?v=EIxsPBbZ_b8",
-	"playlist":["80s"]
+	"playlist":["80s"],
+	"kksk": "20261116"
 	},
 
 	{
@@ -593,7 +604,8 @@
 	"year":1975,
 	"lang":"fr",
 	"youtube":"https://www.youtube.com/watch?v=8NukCxQLoOU",
-	"playlist":["70s"]
+	"playlist":["70s"],
+	"kksk":"20261126"
 	},
 	{
 	"type":"song",
@@ -3333,7 +3345,8 @@
 	"year":null,
 	"lang":"fr",
 	"youtube":"https://www.youtube.com/watch?v=SC06NyI6KKU",
-	"playlist":[""]
+	"playlist":[""],
+	"kksk":"20261130"
 	},
 	{
 	"type":"song",
@@ -3740,7 +3753,8 @@
 	"year":null,
 	"lang":"en",
 	"youtube":"https://www.youtube.com/watch?v=Ms9BBch2y2c",
-	"playlist":[""]
+	"playlist":[""],
+	"kksk":"20261201"
 	},
 	{
 	"type":"song",
@@ -4195,7 +4209,8 @@
 	"year":null,
 	"lang":"en",
 	"youtube":"https://www.youtube.com/watch?v=S-rB0pHI9fU",
-	"playlist":[""]
+	"playlist":[""],
+	"kksk":"20261127"
 	},
 	{
 	"type":"song",
@@ -7710,7 +7725,8 @@
 	"lang":"en",
 	"year": 1981,
 	"youtube":"https://www.youtube.com/watch?v=nIN3IE3DHqc",
-	"playlist":["80s"]
+	"playlist":["80s"],
+	"kksk":"20261118"
 	},
 	{
 	"type":"song",
@@ -7987,7 +8003,8 @@
 	"lang":"fr",
 	"year": 1955,
 	"youtube":"https://www.youtube.com/watch?v=-a6jSciXd3M",
-	"playlist":["variete","50s"]
+	"playlist":["variete","50s"],
+	"kksk": "20261128"
 	},
 	{
 	"type":"song",
@@ -9310,7 +9327,8 @@
 	"title":"Time After Time",
 	"lang":"en",
 	"youtube":"https://www.youtube.com/watch?v=VdQY7BusJNU",
-	"playlist":[""]
+	"playlist":[""],
+	"kksk":"20261202"
 	},
 	{
 	"type":"song",
@@ -9685,9 +9703,10 @@
 	"author":"Renaud",
 	"title":"En cloque",
 	"year":null,
-	"lang":"en",
+	"lang":"fr",
 	"youtube":"https://www.youtube.com/watch?v=sPmyy_IHZg4",
-	"playlist":[""]
+	"playlist":[""],
+	"kksk":"20261123"
 	},
 	{
 	"type":"song",
@@ -10040,7 +10059,8 @@
 	"year":null,
 	"lang":"en",
 	"youtube":"https://www.youtube.com/watch?v=W7JnlfaEU5U",
-	"playlist":[""]
+	"playlist":["80s"],
+	"kksk":"20261119"
 	},
 	{
 	"type":"song",
@@ -10872,9 +10892,10 @@
 	"type":"song",
 	"author":"Niagara",
 	"title":"J'ai Vu",
-	"lang":"en",
+	"lang":"fr",
 	"youtube":"https://www.youtube.com/watch?v=Fe8mocHKHnM",
-	"playlist":[""]
+	"playlist":["80s"],
+	"kksk":"20261117"
 	},
 	{
 	"type":"song",
@@ -11700,7 +11721,7 @@
 	"type":"song",
 	"author":"Beau Dommage",
 	"title":"La Complainte Du Phoque En Alaska",
-	"lang":"en",
+	"lang":"fr",
 	"youtube":"https://www.youtube.com/watch?v=JWKpzJrli9c",
 	"playlist":[""]
 	},
