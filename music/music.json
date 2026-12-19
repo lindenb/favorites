@@ -1,4 +1,14 @@
 [
+{
+	"type":"song",
+	"author":"Bill Withers",
+	"title":"Lean on Me",
+	"year":null,
+	"lang":"en",
+	"youtube":"https://www.youtube.com/watch?v=fOZ-MySzAac",
+	"playlist":[""],
+	"kksk": "20261209"
+	},
 	{
 	"type":"song",
 	"author":"The Rolling Stones",
@@ -61,7 +71,8 @@
 	"year":null,
 	"lang":"en",
 	"youtube":"https://www.youtube.com/watch?v=pnJM_jC7j_4",
-	"playlist":[""]
+	"playlist":[""],
+	"kksk":"20261216"
 	},
 	{
 	"type":"song",
@@ -352,7 +363,8 @@
 	"year":null,
 	"lang":"en",
 	"youtube":"https://www.youtube.com/watch?v=iw6PsIUX1tE",
-	"playlist":[""]
+	"playlist":[""],
+	"kksk":"20261203"
 	},
 	{
 	"type":"song",
@@ -489,9 +501,10 @@
 	"author":"Camille",
 	"title":"Au port",
 	"year":null,
-	"lang":"en",
+	"lang":"fr",
 	"youtube":"https://www.youtube.com/watch?v=NC_Ln12Yspg",
-	"playlist":[""]
+	"playlist":[""],
+	"kksk": "20261219"
 	},
 	{
 	"type":"song",
@@ -2745,9 +2758,10 @@
 	"author":"Niagara",
 	"title":"Flammes de l'Enfer",
 	"year":null,
-	"lang":"en",
+	"lang":"fr",
 	"youtube":"https://www.youtube.com/watch?v=uy6gvPBkJFg",
-	"playlist":[""]
+	"playlist":["80s"],
+	"kksk": "20261214"
 	},
 	{
 	"type":"song",
@@ -3172,7 +3186,8 @@
 	"year":1971,
 	"lang":"en",
 	"youtube":"https://www.youtube.com/watch?v=WRLwTO_T52U",
-	"playlist":[""]
+	"playlist":[""],
+	"kksk": "20261207"
 	},
 	{
 	"type":"song",
@@ -3527,7 +3542,8 @@
 	"year":null,
 	"lang":"en",
 	"youtube":"https://www.youtube.com/watch?v=yCRqltErfwo",
-	"playlist":[""]
+	"playlist":[""],
+	"kksk": "20261217"
 	},
 	{
 	"type":"song",
@@ -4430,7 +4446,8 @@
 	"year":null,
 	"lang":"en",
 	"youtube":"https://www.youtube.com/watch?v=hTWKbfoikeg",
-	"playlist":[""]
+	"playlist":[""],
+	"kksk":"20261218"
 	},
 	{
 	"type":"song",
@@ -5050,7 +5067,7 @@
 	"lang":"en",
 	"youtube":"https://www.youtube.com/watch?v=Vddl9TK5RqU",
 	"playlist":["pop","70s"],
-	"kksk":"2026-06-11"
+	"kksk":"20260611"
 	},
 	{
 	"type":"song",
@@ -5531,7 +5548,7 @@
 	"lang":"fr",
 	"youtube":"https://www.youtube.com/watch?v=hMQv0yXvvpc",
 	"playlist":[""],
-	"kksk":"20251106"
+	"kksk":"20261106"
 	},
 	{
 	"type":"song",
@@ -6003,7 +6020,8 @@
 	"year":1985,
 	"lang":"en",
 	"youtube":"https://www.youtube.com/watch?v=blPf0-WphFQ",
-	"playlist":[""]
+	"playlist":[""],
+	"kksk": "20261215"
 	},
 	{
 	"type":"song",
@@ -7960,7 +7978,8 @@
 	"lang":"fr",
 	"year":1984,
 	"youtube":"https://www.youtube.com/watch?v=XDVZoMlxzJA",
-	"playlist":["variete","80s"]
+	"playlist":["variete","80s"],
+	"kksk": "20261205"
 	},
 	{
 	"type":"song",
@@ -8152,8 +8171,9 @@
 	"title":"Smoke on the Water",
 	"lang":"en",
 	"year":  1972,
-	"youtube":"https://www.youtube.com/watch?v=JgiVd1r6dUU",
-	"playlist":["70s","rock"]
+	"youtube":"https://www.youtube.com/watch?v=Q2FzZSBD5LE",
+	"playlist":["70s","rock"],
+	"kksk":"20261210"
 	},
 	{
 	"type":"song",
@@ -8693,7 +8713,8 @@
 	"lang":"fr",
 	"year":1977,
 	"youtube":"https://www.youtube.com/watch?v=AYq4JikAsTk",
-	"playlist":["variete","70s"]
+	"playlist":["variete","70s"],
+	"kksk":"20261204"
 	},
 	{
 	"type":"song",
@@ -9630,9 +9651,10 @@
 	"author":"Renaud",
 	"title":"Tu vas au bal",
 	"year":null,
-	"lang":"en",
+	"lang":"fr",
 	"youtube":"https://www.youtube.com/watch?v=eCFoATtqsGU",
-	"playlist":[""]
+	"playlist":[""],
+	"kksk":"20261212"
 	},
 	{
 	"type":"song",
@@ -10392,7 +10414,7 @@
 	"year": 1974,
 	"youtube":"https://www.youtube.com/watch?v=pgZ215t1lJQ",
 	"playlist":["kksk","variete"]
-	"kksk":"2025-05-26"
+	"kksk":"20260526"
 	},
 	{
 	"type":"song",
